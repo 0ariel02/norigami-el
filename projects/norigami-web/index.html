@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Norigami | Sushi & Tortas Ahogadas - Guadalajara</title>
+    <meta name="description" content="Fusión perfecta entre cocina japonesa y tortas ahogadas de Guadalajara">
+    <link rel="icon" href="images/norigami-logo.png" type="image/png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ==========================================
+         NAVIGATION
+         ========================================== -->
+    <nav class="nav" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <img src="images/norigami-logo.png" alt="Norigami Logo">
+                <span class="logo-text">NO<span>RI</span>GAMI</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link">Inicio</a></li>
+                <li><a href="#categorias" class="nav-link">Categorías</a></li>
+                <li><a href="#menu" class="nav-link">Menú</a></li>
+                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#hero">Inicio</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#menu">Menú</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+
+    <!-- ==========================================
+         HERO SECTION
+         ========================================== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="images/hero-sushi.jpg" alt="Norigami Restaurant">
+        </div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <div class="hero-logos">
+                <img src="images/norigami-logo.png" alt="Norigami" class="hero-logo animate-float">
+                <img src="images/norigami-logo.png" alt="Norigami" class="hero-logo animate-float delay-200">
+            </div>
+            
+            <p class="hero-subtitle animate-fade-in delay-200">
+                Sushi & <span>Tortas Ahogadas</span>
+            </p>
+            
+            <p class="hero-description animate-fade-in delay-300">
+                La fusión perfecta entre la tradición japonesa y el sabor auténtico de Guadalajara
+            </p>
+            
+            <div class="hero-buttons animate-fade-in delay-400">
+                <a href="#menu" class="btn btn-primary">
+                    <svg class="icon-sm" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/>
+                    </svg>
+                    Ver Menú
+                </a>
+                <a href="#contacto" class="btn btn-outline">
+                    <svg class="icon-sm" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                    </svg>
+                    Ubicación
+                </a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator animate-bounce">
+            <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         CATEGORIES SECTION
+         ========================================== -->
+    <section class="section section-dark" id="categorias">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestras <span class="text-gradient-gold">Categorías</span></h2>
+                <p class="section-description">
+                    Explora nuestra amplia variedad de platillos, desde sushi artesanal hasta las auténticas tortas ahogadas
+                </p>
+            </div>
+            
+            <div class="categories-grid">
+                <!-- Category 1: Sushi -->
+                <div class="category-card" onclick="scrollToCategory('sushi')">
+                    <img src="images/cat-sushi.jpg" alt="Sushi Rolls">
+                    <div class="category-content">
+                        <h3 class="category-title">Sushi Rolls</h3>
+                        <p class="category-description">Rolls artesanales y especiales</p>
+                        <span class="category-link">
+                            Ver menú
+                            <svg class="icon-sm" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+                
+                <!-- Category 2: Tortas Ahogadas -->
+                <div class="category-card" onclick="scrollToCategory('tortas')">
+                    <img src="images/cat-tortas.jpg" alt="Tortas Ahogadas">
+                    <div class="category-content">
+                        <h3 class="category-title">Tortas Ahogadas</h3>
+                        <p class="category-description">Tradición jalisciense</p>
+                        <span class="category-link">
+                            Ver menú
+                            <svg class="icon-sm" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+                
+                <!-- Category 3: Yakimeshi -->
+                <div class="category-card" onclick="scrollToCategory('yakimeshi')">
+                    <img src="images/cat-yakimeshi.jpg" alt="Yakimeshi">
+                    <div class="category-content">
+                        <h3 class="category-title">Yakimeshi</h3>
+                        <p class="category-description">Arroz japonés salteado</p>
+                        <span class="category-link">
+                            Ver menú
+                            <svg class="icon-sm" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+                
+                <!-- Category 4: Tepanyaki -->
+                <div class="category-card" onclick="scrollToCategory('tepanyaki')">
+                    <img src="images/cat-tepanyaki.jpg" alt="Tepanyaki">
+                    <div class="category-content">
+                        <h3 class="category-title">Tepanyaki</h3>
+                        <p class="category-description">Cocina en plancha</p>
+                        <span class="category-link">
+                            Ver menú
+                            <svg class="icon-sm" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+                
+                <!-- Category 5: Noodles -->
+                <div class="category-card" onclick="scrollToCategory('noodles')">
+                    <img src="images/cat-noodles.jpg" alt="Noodles">
+                    <div class="category-content">
+                        <h3 class="category-title">Noodles</h3>
+                        <p class="category-description">Fideos salteados</p>
+                        <span class="category-link">
+                            Ver menú
+                            <svg class="icon-sm" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+                
+                <!-- Category 6: Entradas -->
+                <div class="category-card" onclick="scrollToCategory('entradas')">
+                    <img src="images/cat-entradas.jpg" alt="Entradas">
+                    <div class="category-content">
+                        <h3 class="category-title">Entradas</h3>
+                        <p class="category-description">Para comenzar</p>
+                        <span class="category-link">
+                            Ver menú
+                            <svg class="icon-sm" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+                
+                <!-- Category 7: Tostadas -->
+                <div class="category-card" onclick="scrollToCategory('tostadas')">
+                    <img src="images/cat-tostadas.jpg" alt="Tostadas">
+                    <div class="category-content">
+                        <h3 class="category-title">Tostadas</h3>
+                        <p class="category-description">Tradicionales</p>
+                        <span class="category-link">
+                            Ver menú
+                            <svg class="icon-sm" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+                
+                <!-- Category 8: Combos -->
+                <div class="category-card" onclick="scrollToCategory('combos')">
+                    <img src="images/cat-combo.jpg" alt="Combos">
+                    <div class="category-content">
+                        <h3 class="category-title">Combos</h3>
+                        <p class="category-description">Los más pedidos</p>
+                        <span class="category-link">
+                            Ver menú
+                            <svg class="icon-sm" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ==========================================
+         MENU SECTION
+         ========================================== -->
+    <section class="section section-dark" id="menu">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestro <span class="text-gradient-red">Menú</span></h2>
+                <p class="section-description">
+                    Cada platillo es preparado con ingredientes frescos y mucho amor
+                </p>
+            </div>
+            
+            <!-- Menu Tabs with Icons -->
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-category="entradas">
+                    <span>🥗</span> Entradas
+                </button>
+                <button class="menu-tab" data-category="yakimeshi">
+                    <span>🍚</span> Yakimeshi
+                </button>
+                <button class="menu-tab" data-category="tepanyaki">
+                    <span>🍳</span> Tepanyaki
+                </button>
+                <button class="menu-tab" data-category="noodles">
+                    <span>🍜</span> Noodles
+                </button>
+                <button class="menu-tab" data-category="sushi">
+                    <span>🍣</span> Sushi Rolls
+                </button>
+                <button class="menu-tab" data-category="tortas">
+                    <span>🥖</span> Tortas Ahogadas
+                </button>
+                <button class="menu-tab" data-category="tostadas">
+                    <span>🌮</span> Tostadas
+                </button>
+                <button class="menu-tab" data-category="hamburguesas">
+                    <span>🍔</span> Hamburguesas
+                </button>
+                <button class="menu-tab" data-category="combos">
+                    <span>📦</span> Combos
+                </button>
+                <button class="menu-tab" data-category="postres">
+                    <span>🍰</span> Postres
+                </button>
+            </div>
+            
+            <!-- Entradas -->
+            <div class="menu-content active" id="menu-entradas">
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Kushiyaki Queso</h4>
+                                <p class="product-description">Brochetas empanizadas de queso manchego y philadelphia (3 pz)</p>
+                            </div>
+                            <span class="product-price">$89</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Kushiyaki Mixto</h4>
+                                <p class="product-description">Brochetas combinadas con plátano, camarón o surimi (3 pz)</p>
+                            </div>
+                            <span class="product-price">$93</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Gyozas Cerdo</h4>
+                                <p class="product-description">Raviolis fritos rellenos de cerdo con refrito de pepino (6 pz)</p>
+                            </div>
+                            <span class="product-price">$98</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Gyozas Camarón</h4>
+                                <p class="product-description">Raviolis fritos rellenos de camarón con refrito de pepino (6 pz)</p>
+                            </div>
+                            <span class="product-price">$109</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Ensalada de la Casa <span class="vegetarian-badge">🌱 Veg</span></h4>
+                                <p class="product-description">Surimi, pepino, zanahoria, manzana verde y mango con vinagreta tailandesa</p>
+                            </div>
+                            <span class="product-price">$129</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Mini Dragons</h4>
+                                <p class="product-description">4 pz de esferas de philadelphia rellenas de camarón empanizado con ensalada tampico</p>
+                            </div>
+                            <span class="product-price">$105</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Rollitos Primavera</h4>
+                                <p class="product-description">Hojaldre relleno de philadelphia y proteína a elección (3 pz)</p>
+                            </div>
+                            <span class="product-price">$89</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Yakimeshi -->
+            <div class="menu-content" id="menu-yakimeshi">
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Yakimeshi Vegetariano Grande <span class="vegetarian-badge">🌱 Veg</span></h4>
+                                <p class="product-description">Arroz japonés salteado con vegetales – tamaño grande</p>
+                            </div>
+                            <span class="product-price">$133</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Yakimeshi Pollo Grande</h4>
+                                <p class="product-description">Arroz japonés salteado con pollo a la plancha – tamaño grande</p>
+                            </div>
+                            <span class="product-price">$146</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Yakimeshi Res Grande</h4>
+                                <p class="product-description">Arroz japonés salteado con res – tamaño grande</p>
+                            </div>
+                            <span class="product-price">$167</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Yakimeshi Camarón Grande</h4>
+                                <p class="product-description">Arroz japonés salteado con camarón – tamaño grande</p>
+                            </div>
+                            <span class="product-price">$172</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Yakimeshi al Mango</h4>
+                                <p class="product-description">Arroz grande con camarones tempura, aguacate, philadelphia, salsa especial y ajonjoili</p>
+                            </div>
+                            <span class="product-price">$198</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Yakimeshi al Gratín</h4>
+                                <p class="product-description">Arroz grande con arrachera, queso manchego gratinado, aguacate y chipotle</p>
+                            </div>
+                            <span class="product-price">$198</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tepanyaki -->
+            <div class="menu-content" id="menu-tepanyaki">
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Tepanyaki Vegetariano <span class="vegetarian-badge">🌱 Veg</span></h4>
+                                <p class="product-description">7 verduras a la plancha con salsa de soya y arroz gohan</p>
+                            </div>
+                            <span class="product-price">$139</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Tepanyaki Pollo</h4>
+                                <p class="product-description">Verduras a la plancha con pollo, salsa de soya y arroz gohan</p>
+                            </div>
+                            <span class="product-price">$179</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Tepanyaki Res</h4>
+                                <p class="product-description">Verduras a la plancha con res, salsa de soya y arroz gohan</p>
+                            </div>
+                            <span class="product-price">$180</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Tepanyaki Camarón</h4>
+                                <p class="product-description">Verduras a la plancha con camarón, salsa de soya y arroz gohan</p>
+                            </div>
+                            <span class="product-price">$189</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Tepanyaki Mixto</h4>
+                                <p class="product-description">Verduras a la plancha con pollo y camarón, salsa de soya y arroz gohan</p>
+                            </div>
+                            <span class="product-price">$199</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Tepanyaki Arrachera</h4>
+                                <p class="product-description">Verduras a la plancha con arrachera de cerdo, salsa de soya y arroz gohan</p>
+                            </div>
+                            <span class="product-price">$189</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Noodles -->
+            <div class="menu-content" id="menu-noodles">
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Noodles Vegetariano <span class="vegetarian-badge">🌱 Veg</span></h4>
+                                <p class="product-description">Pasta de trigo con 5 verduras y arroz gohan</p>
+                            </div>
+                            <span class="product-price">$149</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Noodles Pollo</h4>
+                                <p class="product-description">Pasta de trigo con pollo y verduras, acompañado de arroz gohan</p>
+                            </div>
+                            <span class="product-price">$185</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Noodles Res</h4>
+                                <p class="product-description">Pasta de trigo con res y verduras, acompañado de arroz gohan</p>
+                            </div>
+                            <span class="product-price">$187</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Noodles Camarón</h4>
+                                <p class="product-description">Pasta de trigo con camarón y verduras, acompañado de arroz gohan</p>
+                            </div>
+                            <span class="product-price">$199</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Noodles Mixto</h4>
+                                <p class="product-description">Pasta de trigo con pollo y camarón, acompañado de arroz gohan</p>
+                            </div>
+                            <span class="product-price">$208</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Noodles Arrachera</h4>
+                                <p class="product-description">Pasta de trigo con arrachera de cerdo y verduras, acompañado de arroz gohan</p>
+                            </div>
+                            <span class="product-price">$199</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Sushi Rolls -->
+            <div class="menu-content" id="menu-sushi">
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Ebby Maki Crunch</h4>
+                                <p class="product-description">Camarón, aguacate, pepino, zanahoria y philadelphia con cobertura de philadelphia, camarón empanizado y crunch</p>
+                            </div>
+                            <span class="product-price">$216</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Takis Roll</h4>
+                                <p class="product-description">Philadelphia, Takis Flamin' Hot, camarón, aguacate y pepino con queso manchego y sriracha</p>
+                            </div>
+                            <span class="product-price">$225</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Sushi Pizza</h4>
+                                <p class="product-description">Base empanizada sin alga con arrachera de cerdo, aguacate, philadelphia, queso fundido y pepperoni</p>
+                            </div>
+                            <span class="product-price">$225</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Bombs Bumm</h4>
+                                <p class="product-description">Dragon ball empanizado con arrachera de cerdo, philadelphia, queso fundido y aguacate</p>
+                            </div>
+                            <span class="product-price">$219</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Fujiyama Horneado</h4>
+                                <p class="product-description">Pastelillo de arroz con ensalada tampico, aguacate, philadelphia, pollo y queso fundido</p>
+                            </div>
+                            <span class="product-price">$229</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Gratinado Especial</h4>
+                                <p class="product-description">Sushi empanizado con camarón, aguacate, philadelphia, queso fundido y ensalada tampico</p>
+                            </div>
+                            <span class="product-price">$198</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Chipocludo</h4>
+                                <p class="product-description">Sushi empanizado con pollo, chipotle, aguacate, philadelphia y ensalada tampico</p>
+                            </div>
+                            <span class="product-price">$198</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Mar y Tierra</h4>
+                                <p class="product-description">Sushi empanizado con res, camarón, philadelphia y vegetales</p>
+                            </div>
+                            <span class="product-price">$155</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tortas Ahogadas -->
+            <div class="menu-content" id="menu-tortas">
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Torta Carnita Maciza</h4>
+                                <p class="product-description">Torta de carnitas estilo guisado</p>
+                            </div>
+                            <span class="product-price">$65</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Torta Buche</h4>
+                                <p class="product-description">Torta de buche estilo guisado</p>
+                            </div>
+                            <span class="product-price">$69</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Torta Lengua</h4>
+                                <p class="product-description">Torta de lengua estilo guisado</p>
+                            </div>
+                            <span class="product-price">$69</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Torta Camarón</h4>
+                                <p class="product-description">Torta con camarón preparado al estilo local</p>
+                            </div>
+                            <span class="product-price">$99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tostadas -->
+            <div class="menu-content" id="menu-tostadas">
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Tostada Buche/Lengua/Mixta</h4>
+                                <p class="product-description">Tostada con buche, lengua o combinación</p>
+                            </div>
+                            <span class="product-price">$75</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Tostada Cuerito/Pierna</h4>
+                                <p class="product-description">Tostada con cuerito o pierna maciza</p>
+                            </div>
+                            <span class="product-price">$68</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Tostada Vegetariana <span class="vegetarian-badge">🌱 Veg</span></h4>
+                                <p class="product-description">Tostada sin proteína animal</p>
+                            </div>
+                            <span class="product-price">$45</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Taco Dorado</h4>
+                                <p class="product-description">Taco dorado sencillo (pieza)</p>
+                            </div>
+                            <span class="product-price">$14</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Tacos Come y Calla</h4>
+                                <p class="product-description">3 tacos dorados con ensalada de camarón, cebolla, jitomate, pepino y salsas negras</p>
+                            </div>
+                            <span class="product-price">$129</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Hamburguesas -->
+            <div class="menu-content" id="menu-hamburguesas">
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Paquete Revelde #1</h4>
+                                <p class="product-description">Hamburguesa de pollo empanizado o a la plancha con queso amarillo, papas y agua fresca</p>
+                            </div>
+                            <span class="product-price">$169</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Paquete Renegado #2</h4>
+                                <p class="product-description">Hamburguesa de pollo con queso amarillo, manchego, aguacate, papas y agua fresca</p>
+                            </div>
+                            <span class="product-price">$189</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Paquete Indomable #3</h4>
+                                <p class="product-description">Doble carne (pollo y res) con quesos, papas y refresco</p>
+                            </div>
+                            <span class="product-price">$199</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Paquete El Inevitable #4</h4>
+                                <p class="product-description">Hamburguesa con res y camarón, quesos, aguacate, papas y refresco</p>
+                            </div>
+                            <span class="product-price">$249</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Combos -->
+            <div class="menu-content" id="menu-combos">
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Combo #1</h4>
+                                <p class="product-description">1 sushi empanizado (camarón/surimi), 1 yakimeshi chico vegetariano, 1 dedo de queso manchego empanizado, 1 agua fresca 500ml</p>
+                            </div>
+                            <span class="product-price">$179</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Combo #2</h4>
+                                <p class="product-description">1 dragon ball (camarón/surimi), 1 rollito primavera vegetariano, 1 dedo de queso manchego, 1 agua fresca 500ml</p>
+                            </div>
+                            <span class="product-price">$179</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Combo #3</h4>
+                                <p class="product-description">1 yakimeshi mediano (pollo/camarón con aguacate y philadelphia), 2 rollitos primavera vegetarianos, 1 agua fresca 500ml</p>
+                            </div>
+                            <span class="product-price">$179</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Paquete 1 Torta + 2 Tacos + Agua</h4>
+                                <p class="product-description">1 torta, 2 tacos y 1 agua fresca</p>
+                            </div>
+                            <span class="product-price">$99</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Paquete Familiar</h4>
+                                <p class="product-description">5 tortas, 5 tacos y 5 aguas frescas</p>
+                            </div>
+                            <span class="product-price">$480</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Paquete Amigos</h4>
+                                <p class="product-description">10 tortas, 10 tacos, 10 aguas frescas y 5 órdenes de carne</p>
+                            </div>
+                            <span class="product-price">$1,050</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Postres -->
+            <div class="menu-content" id="menu-postres">
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Helado Frito <span class="vegetarian-badge">🌱 Veg</span></h4>
+                                <p class="product-description">Porción individual</p>
+                            </div>
+                            <span class="product-price">$89</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Platanis Flamecados <span class="vegetarian-badge">🌱 Veg</span></h4>
+                                <p class="product-description">Plátano flambeado con ron y canela</p>
+                            </div>
+                            <span class="product-price">$149</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">4 Bolas de Helado <span class="vegetarian-badge">🌱 Veg</span></h4>
+                                <p class="product-description">Porción con 4 bolas de helado</p>
+                            </div>
+                            <span class="product-price">$55</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-header">
+                            <div class="product-info">
+                                <h4 class="product-name">Platanitos Holiadrados <span class="vegetarian-badge">🌱 Veg</span></h4>
+                                <p class="product-description">Plátano hojaldrado</p>
+                            </div>
+                            <span class="product-price">$109</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ==========================================
+         ABOUT SECTION
+         ========================================== -->
+    <section class="section section-dark" id="nosotros">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>Nuestra <span class="text-gradient-gold">Historia</span></h2>
+                    <p>
+                        <strong>Norigami</strong> nace de la pasión por fusionar dos mundos culinarios 
+                        extraordinarios: la refinada cocina japonesa y la vibrante tradición tapatía.
+                    </p>
+                    <p>
+                        En el corazón de Guadalajara, creamos una experiencia gastronómica única donde el 
+                        <span class="text-red">sushi artesanal</span> convive armoniosamente con las 
+                        <span class="text-gold">auténticas tortas ahogadas</span> que definen nuestra identidad jalisciense.
+                    </p>
+                    <p>
+                        Cada platillo es una obra de arte, preparado con ingredientes frescos, técnicas tradicionales 
+                        y una pizca de creatividad que nos hace únicos.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <svg fill="#fbbf24" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                            </svg>
+                            <span>Ingredientes Premium</span>
+                        </div>
+                        <div class="about-feature">
+                            <svg fill="#dc2626" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"/>
+                            </svg>
+                            <span>Hecho con Amor</span>
+                        </div>
+                        <div class="about-feature">
+                            <svg fill="#22c55e" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M5.5 17a4.5 4.5 0 01-1.44-8.765 4.5 4.5 0 018.302-3.046 3.5 3.5 0 014.504 4.272A4 4 0 0115 17H5.5zm3.75-2.75a.75.75 0 001.5 0V9.66l1.95 2.1a.75.75 0 101.1-1.02l-3.25-3.5a.75.75 0 00-1.1 0l-3.25 3.5a.75.75 0 101.1 1.02l1.95-2.1v4.59z" clip-rule="evenodd"/>
+                            </svg>
+                            <span>Opciones Vegetarianas</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-gallery">
+                    <img src="images/gallery-1.jpg" alt="Sushi preparación">
+                    <img src="images/gallery-2.jpg" alt="Cocina">
+                    <img src="images/gallery-3.jpg" alt="Tortas">
+                    <img src="images/gallery-4.jpg" alt="Restaurante">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ==========================================
+         CONTACT SECTION
+         ========================================== -->
+    <section class="section section-dark" id="contacto">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Visítanos en <span class="text-gradient-red">Guadalajara</span></h2>
+                <p class="section-description">
+                    Te esperamos con los brazos abiertos para compartir una experiencia gastronómica inolvidable
+                </p>
+            </div>
+            
+            <div class="contact-grid">
+                <!-- Location Card -->
+                <div class="contact-card">
+                    <div class="contact-icon red">
+                        <svg fill="#dc2626" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3>Ubicación</h3>
+                    <p>
+                        Av. México 1234<br>
+                        Col. Americana<br>
+                        Guadalajara, Jalisco
+                    </p>
+                </div>
+                
+                <!-- Hours Card -->
+                <div class="contact-card">
+                    <div class="contact-icon gold">
+                        <svg fill="#fbbf24" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3>Horario</h3>
+                    <p>
+                        Lunes - Jueves: 1:00 PM - 10:00 PM<br>
+                        Viernes - Sábado: 1:00 PM - 11:00 PM<br>
+                        Domingo: 1:00 PM - 9:00 PM
+                    </p>
+                </div>
+                
+                <!-- Contact Card -->
+                <div class="contact-card">
+                    <div class="contact-icon green">
+                        <svg fill="#22c55e" viewBox="0 0 20 20">
+                            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                        </svg>
+                    </div>
+                    <h3>Contacto</h3>
+                    <p>
+                        WhatsApp: <a href="https://wa.me/523312119064" target="_blank" rel="noopener">(33) 1211 9064</a><br>
+                        <a href="mailto:hola@norigami.mx">hola@norigami.mx</a>
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Google Maps Embed -->
+            <div class="map-container" style="width: 100%; height: 450px; border-radius: 16px; overflow: hidden; border: 1px solid var(--gray-dark);">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3732.847795188199!2d-103.34933142409688!3d20.67674798062397!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8428aeb904fdd4f5%3A0x8f6bfa76a44e119f!2sNorigami!5e0!3m2!1ses-419!2smx!4v1710432000000!5m2!1ses-419!2smx" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         WHATSAPP FLOATING BUTTON
+         ========================================== -->
+    <a href="https://wa.me/523312119064" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 7.933-2.082c2.42 1.37 5.173 2.082 8.067 2.082 8.837 0 16-7.163 16-16s-7.163-16-16-16zM16 29.467c-2.482 0-4.908-0.646-7.07-1.87l-0.507-0.292-5.245 1.377 1.407-5.209-0.331-0.533c-1.332-2.11-2.037-4.544-2.037-7.024 0-7.435 6.057-13.492 13.492-13.492s13.492 6.057 13.492 13.492-6.057 13.492-13.492 13.492zM21.793 18.793c-0.214-0.107-1.262-0.622-1.456-0.694-0.194-0.072-0.336-0.107-0.477 0.107s-0.547 0.694-0.672 0.836c-0.125 0.142-0.25 0.16-0.464 0.053-1.783-0.893-2.953-1.591-4.13-3.608-0.312-0.534 0.312-0.497 0.893-1.655 0.098-0.194 0.049-0.363-0.027-0.509-0.076-0.146-0.672-1.619-0.921-2.217-0.242-0.579-0.487-0.5-0.672-0.509-0.174-0.009-0.373-0.009-0.571-0.009s-0.52 0.071-0.793 0.366c-0.272 0.295-1.04 1.016-1.04 2.479s1.065 2.876 1.213 3.074c0.148 0.198 2.095 3.2 5.076 4.487 1.956 0.844 2.724 0.898 3.698 0.757 0.595-0.086 1.262-0.516 1.44-1.013 0.178-0.497 0.178-0.924 0.125-1.013-0.053-0.089-0.214-0.142-0.428-0.249z"/>
+        </svg>
+    </a>
+
+    <!-- ==========================================
+         SOCIAL FLOATING BUTTON (MENU)
+         ========================================== -->
+    <button class="social-float" id="socialFloatBtn" aria-label="Redes sociales">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 12v.01M12 12v.01M20 12v.01M12 4v.01M12 20v.01" />
+        </svg>
+    </button>
+    <div class="social-menu" id="socialMenu">
+        <a href="https://www.facebook.com/norigamisushi" target="_blank" rel="noopener">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+            Facebook
+        </a>
+        <a href="https://www.instagram.com/norigami.sushi?igsh=MWZ4b3RnMmU1Zjc2cA==" target="_blank" rel="noopener">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073z"/>
+            </svg>
+            Instagram
+        </a>
+        <a href="https://www.tiktok.com/@norigamicocinajaponesa?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.76-.08 1.4-.54 2.79-1.35 3.99-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+            </svg>
+            TikTok
+        </a>
+    </div>
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="images/norigami-logo.png" alt="Norigami">
+                <span>NO<span>RI</span>GAMI</span>
+            </div>
+            
+            <div class="footer-social">
+                <a href="https://www.facebook.com/norigamisushi" target="_blank" rel="noopener" aria-label="Instagram">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073z"/>
+                    </svg>
+                </a>
+                <a href="https://www.facebook.com/norigamisushi" target="_blank" rel="noopener" aria-label="Facebook">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                    </svg>
+                </a>
+                <a href="https://www.tiktok.com/@norigamicocinajaponesa?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener" aria-label="TikTok">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.76-.08 1.4-.54 2.79-1.35 3.99-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+                    </svg>
+                </a>
+                <a href="mailto:hola@norigami.mx" aria-label="Email">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                    </svg>
+                </a>
+            </div>
+            
+            <div class="footer-copyright">
+                <p>© 2024 Norigami.</p>
+                <p>Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+     JAVASCRIPT
+     ========================================== -->
+    <script src="js/main.js"></script>
+</body>
+</html>
